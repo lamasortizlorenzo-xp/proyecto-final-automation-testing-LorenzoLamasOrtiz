@@ -29,6 +29,19 @@ Este proyecto tiene como objetivo automatizar pruebas funcionales sobre la inter
 2. Instalar dependencias:
    ```bash
    pip install -r requirements.txt
-## Buenas pr醕ticas aplicadas
+   ```
+
+## Ejecuci贸n de pruebas
+Con el entorno virtual activado y ubicados en la ra铆z del proyecto:
+```bash
+pytest
+```
+
+## C贸mo interpretar los reportes
+- En la consola de `pytest` se muestra el estado de cada prueba (`PASSED` / `FAILED`) y el tiempo total de ejecuci贸n.
+- Al finalizar se genera `reports/report.html`, donde se visualiza el resumen de casos aprobados y fallidos, duraci贸n, trazas de error y capturas asociadas a pruebas fallidas.
+- Los archivos en `logs/` registran el paso a paso de cada ejecuci贸n para facilitar la depuraci贸n.
+
+## Buenas pr谩cticas aplicadas
 - Pruebas independientes con fixtures y Page Object Model.
-- Capturas autom醫icas y registro de logs ante fallos.
+- Capturas autom谩ticas y registro de logs ante fallos.
