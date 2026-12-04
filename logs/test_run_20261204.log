@@ -1,0 +1,71 @@
+2026-12-04 18:42:19,139 | INFO | test_api_jsonplaceholder | API GET /posts - validando listado de publicaciones
+2026-12-04 18:42:19,340 | INFO | test_api_jsonplaceholder | GET /posts validado correctamente (200 OK)
+2026-12-04 18:42:19,343 | INFO | test_api_jsonplaceholder | API POST /posts - creando nuevo post
+2026-12-04 18:42:19,539 | INFO | test_api_jsonplaceholder | POST /posts creado con ID 101
+2026-12-04 18:42:19,541 | INFO | test_api_jsonplaceholder | API DELETE /posts/1 - eliminando recurso
+2026-12-04 18:42:19,727 | INFO | test_api_jsonplaceholder | DELETE /posts/1 validado correctamente
+2026-12-04 18:42:19,730 | INFO | test_api_jsonplaceholder | API GET /posts/99999 - validando escenario de error 404
+2026-12-04 18:42:19,760 | INFO | test_api_jsonplaceholder | Escenario negativo 404 validado
+2026-12-04 18:42:19,763 | INFO | test_api_jsonplaceholder | API Flujo encadenado: crear post y consultar usuario asociado
+2026-12-04 18:42:20,140 | INFO | test_api_jsonplaceholder | Flujo encadenado validado correctamente
+2026-12-04 18:42:26,615 | INFO | test_ui_saucedemo | Iniciando prueba: login exitoso con usuario estándar
+2026-12-04 18:42:27,615 | INFO | test_ui_saucedemo | Login exitoso validado
+2026-12-04 18:42:30,698 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: usuario_inexistente
+2026-12-04 18:42:31,136 | INFO | test_ui_saucedemo | Error esperado verificado para usuario_inexistente
+2026-12-04 18:42:34,220 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: password_incorrecto
+2026-12-04 18:42:34,665 | INFO | test_ui_saucedemo | Error esperado verificado para password_incorrecto
+2026-12-04 18:42:37,645 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: usuario_bloqueado
+2026-12-04 18:42:38,097 | INFO | test_ui_saucedemo | Error esperado verificado para usuario_bloqueado
+2026-12-04 18:42:41,131 | INFO | test_ui_saucedemo | Iniciando prueba: agregar producto al carrito
+2026-12-04 18:42:42,118 | INFO | test_ui_saucedemo | Producto agregado y contador del carrito en 1
+2026-12-04 18:42:45,124 | INFO | test_ui_saucedemo | Iniciando prueba: navegar a la vista del carrito
+2026-12-04 18:42:46,155 | INFO | test_ui_saucedemo | Navegación a cart.html verificada
+2026-12-04 18:42:49,192 | INFO | test_ui_saucedemo | Iniciando prueba: carga de pantalla de login
+2026-12-04 18:42:49,438 | INFO | test_ui_saucedemo | Pantalla de login cargada correctamente
+2026-12-04 18:46:36,870 | INFO | test_api_jsonplaceholder | API GET /posts - validando listado de publicaciones
+2026-12-04 18:46:36,907 | INFO | test_api_jsonplaceholder | GET /posts validado correctamente (200 OK)
+2026-12-04 18:46:36,910 | INFO | test_api_jsonplaceholder | API POST /posts - creando nuevo post
+2026-12-04 18:46:37,105 | INFO | test_api_jsonplaceholder | POST /posts creado con ID 101
+2026-12-04 18:46:37,114 | INFO | test_api_jsonplaceholder | API DELETE /posts/1 - eliminando recurso
+2026-12-04 18:46:37,302 | INFO | test_api_jsonplaceholder | DELETE /posts/1 validado correctamente
+2026-12-04 18:46:37,307 | INFO | test_api_jsonplaceholder | API GET /posts/99999 - validando escenario de error 404
+2026-12-04 18:46:37,358 | INFO | test_api_jsonplaceholder | Escenario negativo 404 validado
+2026-12-04 18:46:37,360 | INFO | test_api_jsonplaceholder | API Flujo encadenado: crear post y consultar usuario asociado
+2026-12-04 18:46:37,596 | INFO | test_api_jsonplaceholder | Flujo encadenado validado correctamente
+2026-12-04 18:46:38,532 | INFO | test_ui_saucedemo | Iniciando prueba: login exitoso con usuario estándar
+2026-12-04 18:46:42,718 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: usuario_inexistente
+2026-12-04 18:46:43,155 | INFO | test_ui_saucedemo | Error esperado verificado para usuario_inexistente
+2026-12-04 18:46:46,183 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: password_incorrecto
+2026-12-04 18:46:46,619 | INFO | test_ui_saucedemo | Error esperado verificado para password_incorrecto
+2026-12-04 18:46:49,766 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: usuario_bloqueado
+2026-12-04 18:46:50,197 | INFO | test_ui_saucedemo | Error esperado verificado para usuario_bloqueado
+2026-12-04 18:46:53,187 | INFO | test_ui_saucedemo | Iniciando prueba: agregar producto al carrito
+2026-12-04 18:46:54,196 | INFO | test_ui_saucedemo | Producto agregado y contador del carrito en 1
+2026-12-04 18:46:57,179 | INFO | test_ui_saucedemo | Iniciando prueba: navegar a la vista del carrito
+2026-12-04 18:46:58,179 | INFO | test_ui_saucedemo | Navegación a cart.html verificada
+2026-12-04 18:47:01,221 | INFO | test_ui_saucedemo | Iniciando prueba: carga de pantalla de login
+2026-12-04 18:47:01,473 | INFO | test_ui_saucedemo | Pantalla de login cargada correctamente
+2026-12-04 18:48:01,531 | INFO | test_api_jsonplaceholder | API GET /posts - validando listado de publicaciones
+2026-12-04 18:48:01,576 | INFO | test_api_jsonplaceholder | GET /posts validado correctamente (200 OK)
+2026-12-04 18:48:01,579 | INFO | test_api_jsonplaceholder | API POST /posts - creando nuevo post
+2026-12-04 18:48:01,761 | INFO | test_api_jsonplaceholder | POST /posts creado con ID 101
+2026-12-04 18:48:01,771 | INFO | test_api_jsonplaceholder | API DELETE /posts/1 - eliminando recurso
+2026-12-04 18:48:01,976 | INFO | test_api_jsonplaceholder | DELETE /posts/1 validado correctamente
+2026-12-04 18:48:01,979 | INFO | test_api_jsonplaceholder | API GET /posts/99999 - validando escenario de error 404
+2026-12-04 18:48:02,008 | INFO | test_api_jsonplaceholder | Escenario negativo 404 validado
+2026-12-04 18:48:02,010 | INFO | test_api_jsonplaceholder | API Flujo encadenado: crear post y consultar usuario asociado
+2026-12-04 18:48:02,265 | INFO | test_api_jsonplaceholder | Flujo encadenado validado correctamente
+2026-12-04 18:48:03,175 | INFO | test_ui_saucedemo | Iniciando prueba: login exitoso con usuario estándar
+2026-12-04 18:48:04,111 | INFO | test_ui_saucedemo | Login exitoso validado
+2026-12-04 18:48:07,196 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: usuario_inexistente
+2026-12-04 18:48:07,621 | INFO | test_ui_saucedemo | Error esperado verificado para usuario_inexistente
+2026-12-04 18:48:10,629 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: password_incorrecto
+2026-12-04 18:48:11,098 | INFO | test_ui_saucedemo | Error esperado verificado para password_incorrecto
+2026-12-04 18:48:14,159 | INFO | test_ui_saucedemo | Iniciando prueba negativa de login: usuario_bloqueado
+2026-12-04 18:48:14,585 | INFO | test_ui_saucedemo | Error esperado verificado para usuario_bloqueado
+2026-12-04 18:48:17,675 | INFO | test_ui_saucedemo | Iniciando prueba: agregar producto al carrito
+2026-12-04 18:48:18,639 | INFO | test_ui_saucedemo | Producto agregado y contador del carrito en 1
+2026-12-04 18:48:21,649 | INFO | test_ui_saucedemo | Iniciando prueba: navegar a la vista del carrito
+2026-12-04 18:48:22,692 | INFO | test_ui_saucedemo | Navegación a cart.html verificada
+2026-12-04 18:48:25,748 | INFO | test_ui_saucedemo | Iniciando prueba: carga de pantalla de login
+2026-12-04 18:48:25,983 | INFO | test_ui_saucedemo | Pantalla de login cargada correctamente

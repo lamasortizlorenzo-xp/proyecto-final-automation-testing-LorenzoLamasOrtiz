@@ -1,0 +1,27 @@
+{
+  "valid_user": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expected_url_part": "inventory.html"
+  },
+  "invalid_users": [
+    {
+      "case_name": "usuario_inexistente",
+      "username": "usuario_falso",
+      "password": "secret_sauce",
+      "expected_error": "Username and password do not match"
+    },
+    {
+      "case_name": "password_incorrecto",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "expected_error": "Username and password do not match"
+    },
+    {
+      "case_name": "usuario_bloqueado",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_error": "Sorry, this user has been locked out."
+    }
+  ]
+}
