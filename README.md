@@ -29,3 +29,6 @@ Este proyecto tiene como objetivo automatizar pruebas funcionales sobre la inter
 2. Instalar dependencias:
    ```bash
    pip install -r requirements.txt
+## Buenas prácticas aplicadas
+- Pruebas independientes con fixtures y Page Object Model.
+- Capturas automáticas y registro de logs ante fallos.
